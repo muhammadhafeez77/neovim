@@ -49,6 +49,7 @@ return {
                     "dockerfile",
                     "gitignore",
                     "astro",
+                    "cpp",
                 },
                 -- auto install above language parsers
                 auto_install = false,
