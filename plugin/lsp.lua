@@ -150,12 +150,26 @@ vim.lsp.config['nil_ls'] = {
     }
 }
 
+-- clangd for C/C++
 vim.lsp.config['clangd'] = {
     cmd = { 'clangd' },
     filetypes = { 'c', 'cpp', 'objc', 'objcpp' },
     root_markers = { 'compile_commands.json', 'compile_flags.txt', '.git' },
     capabilities = caps,
 }
+
+-- Enable LSP folding when an attached server supports it
+vim.api.nvim_create_autocmd('LspAttach', {
+    callback = function(args)
+        local client = vim.lsp.get_client_by_id(args.data.client_id)
+        if client and client:supports_method('textDocument/foldingRange') then
+            local win = vim.api.nvim_get_current_win()
+            vim.wo[win][0].foldmethod = 'expr'
+            vim.wo[win][0].foldexpr = 'v:lua.vim.lsp.foldexpr()'
+        end
+    end,
+})
+
 
 vim.lsp.enable('clangd')
 vim.lsp.enable('luals')

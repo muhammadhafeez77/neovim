@@ -53,3 +53,9 @@ set.incsearch = true
 
 -- faster cursor hold
 set.updatetime = 50
+
+
+-- Code folding (keep files unfolded on open)
+vim.opt.foldlevel = 99
+vim.opt.foldlevelstart = 99
+vim.opt.foldenable = true

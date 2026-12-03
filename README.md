@@ -6,8 +6,8 @@ This document provides a simple and organized overview of all the custom keybind
 # LSP servers + Tools :
 
 I am migrating my lsp config to /lua/plugins/lsp.lua because nvim v0.11 allows a very minimal debloated way to setup language server protocols. 
-
-Below is a running list of what and how to install the lsp's that are going to be configured in this build. I will avoid mason for now because I think its better to have full control over your system, and not outsource it to mason. Just uncommonet `return {` in /plugins/lsp.lua from the original lspconfig if you want to go that route.
+Below is a running list of what and how to install the lsp's that are going to be configured in this build.
+Just uncomment `return {` in /plugins/lsp.lua from the original lspconfig if you want to go that route.
 
 1. { lua-language-server } 
   - refer to distro ( pacman -Ss lua-language-server )
@@ -26,6 +26,7 @@ Below is a running list of what and how to install the lsp's that are going to b
 - ( Currently this error is only seen in debain based distros . PS : I haven't and dont use windows and macos. So :(  )
 - You can also run these commands from terminal: 
 ```sh
+
     nvim --headless "+Lazy! install" +qa
     nvim --headless "+Lazy! update" +qa
     nvim --headless "+Lazy! sync" +qa
@@ -83,7 +84,6 @@ Below is a running list of what and how to install the lsp's that are going to b
 |------|-----------------|-----------------------------------------------------------------------------------|
 | `n`  | `<leader>cc`    | Run `php-cs-fixer` to lint and format PHP files                                   |
 | `n`  | `<F3>`          | Format code (`LSP`)                                                               |
-| `n`  | `<leader>mr`    | Toggle Markdown Plugin                                                            |
 
 ---
 
@@ -140,6 +140,17 @@ Below is a running list of what and how to install the lsp's that are going to b
 | `n`  | `<leader>dg`    | Run `DogeGenerate` (comment documentation generation)                            |
 | `n`  | `<leader>s`     | Replace all instances of the word (Whole File)                                   |
 | `n`  | `<leader>l`     | Replace all instances of the word (Current Line)                                 |
+
+---
+
+
+## Markdown and Code Folding
+| Mode | Key             | Action                                                                           |
+|------|-----------------|----------------------------------------------------------------------------------|
+| `n`  | `<leader>mr`    | Toggle Markdown Plugin                                                           |
+| `n`  | `za`            | Toggle the fold under your cursor open/closed                                    |
+| `n`  | `zM`            | Close all folds in the file                                                      |
+| `n`  | `zR`            | Open all folds in the file                                                       |
 
 ---
 
