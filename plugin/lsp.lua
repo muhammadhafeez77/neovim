@@ -21,14 +21,14 @@ vim.diagnostic.config({
         },
     },
 })
--- put early in lsp.lua
+
 local orig = vim.lsp.util.open_floating_preview
 ---@diagnostic disable-next-line: duplicate-set-field
 function vim.lsp.util.open_floating_preview(contents, syntax, opts, ...)
     opts            = opts or {}
     opts.border     = opts.border or 'rounded'
-    opts.max_width  = opts.max_width or 80
-    opts.max_height = opts.max_height or 24
+    opts.max_width  = opts.max_width or 50
+    opts.max_height = opts.max_height or 18
     opts.wrap       = opts.wrap ~= false
     return orig(contents, syntax, opts, ...)
 end
@@ -57,7 +57,6 @@ vim.api.nvim_create_autocmd('LspAttach', {
 
         -- Put near your LSP on_attach
         local excluded_filetypes = { php = true }
-
         -- Auto-format on save (only if server can't do WillSaveWaitUntil)
         if not client:supports_method('textDocument/willSaveWaitUntil')
             and client:supports_method('textDocument/formatting')

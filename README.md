@@ -56,6 +56,7 @@ Below is a running list of what and how to install the lsp's that are going to b
 | `n`  | `<leader>vt`       |  Open terminal in vertical split                                               |
 | `n`  | `<leader>st`       |  Open terminal in horizontal split                                             |
 | `n`  | `C-w , h/j/k/l`    |  Navigate between terminal and editor                                          |
+| `n`  | `C-w , v/s`        |  Open in vertical or horizontal split                                          |
 
 
 ---
@@ -118,7 +119,7 @@ Below is a running list of what and how to install the lsp's that are going to b
 | `n`       | `gi`       | Go to implementation                                                              |
 | `n`       | `go`       | Go to type definition                                                             |
 | `n`       | `gr`       | Show references                                                                   |
-| `n`       | `gs`       | Show signature help                                                               |
+| `n`       | `gs`       | Show signature Show                                                               |
 | `n`       | `gl`       | Show diagnostics in a floating window                                             |
 | `n`       | `<F2>`     | Rename symbol                                                                     |
 | `n`, `x`  | `<F3>`     | Format code asynchronously                                                        |
@@ -131,7 +132,8 @@ Below is a running list of what and how to install the lsp's that are going to b
 | Mode | Key             | Action                                                                           |
 |------|-----------------|----------------------------------------------------------------------------------|
 | `n`  | `<leader>dg`    | Run `DogeGenerate` (comment documentation generation)                            |
-| `n`  | `<leader>s`     | Replace all instances of the word under the cursor on the current line           |
+| `n`  | `<leader>s`     | Replace all instances of the word (Whole File)                                   |
+| `n`  | `<leader>l`     | Replace all instances of the word (Current Line)                                 |
 
 ---
 
