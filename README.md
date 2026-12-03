@@ -1,4 +1,4 @@
-# Neovim  Documentation
+Neovim  Documentation
 
 This document provides a simple and organized overview of all the custom keybinds defined in my Neovim configuration.
 
@@ -24,8 +24,13 @@ Below is a running list of what and how to install the lsp's that are going to b
 1. If opening nvim gives you a treesitter error ,
 - switch to backup-treesitter.lua , make it treesitter.lua and make treesitter.lua to backup.
 - ( Currently this error is only seen in debain based distros . PS : I haven't and dont use windows and macos. So :(  )
-
- 
+- You can also run these commands from terminal: 
+```sh
+    nvim --headless "+Lazy! install" +qa
+    nvim --headless "+Lazy! update" +qa
+    nvim --headless "+Lazy! sync" +qa
+    nvim --headless "+TSInstallSync lua markdown markdown_inline" +qa
+```
 
 3. Also for your use case put the {clang.format} file in {~}, 
   -  (sudo cp ~/.config/nvim/clang-format ~/.clang-format)
@@ -78,6 +83,7 @@ Below is a running list of what and how to install the lsp's that are going to b
 |------|-----------------|-----------------------------------------------------------------------------------|
 | `n`  | `<leader>cc`    | Run `php-cs-fixer` to lint and format PHP files                                   |
 | `n`  | `<F3>`          | Format code (`LSP`)                                                               |
+| `n`  | `<leader>mr`    | Toggle Markdown Plugin                                                            |
 
 ---
 
